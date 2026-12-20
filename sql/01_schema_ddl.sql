@@ -1,5 +1,5 @@
 CREATE DATABASE IF NOT EXISTS ecommerce_retention;
-USE ecomerce_retention;
+USE ecommerce_retention;
 
 -- 1 Raw Staging table(loaded directly from CSV)
 DROP TABLE IF EXISTS stg_ecommerce;
