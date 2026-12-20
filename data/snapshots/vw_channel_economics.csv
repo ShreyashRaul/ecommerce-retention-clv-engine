@@ -1,0 +1,8 @@
+traffic_source,total_customers,converting_customers,repeat_buyer_pct,cart_abandonment_pct,avg_order_value_usd,avg_clv_usd,total_revenue_usd
+organic,8598,7178.0,53.57,16.52,111.31,236.85,2036399.24
+direct,7893,6413.0,49.04,18.75,109.73,222.38,1755276.35
+email,1232,917.0,40.18,25.57,103.53,191.05,235379.34
+paid,992,791.0,49.5,20.26,107.35,215.72,213994.41
+social,831,661.0,48.26,20.46,103.03,210.54,174958.21
+referral,399,308.0,45.36,22.81,100.12,193.51,77209.92
+no_session,55,0.0,0.0,0.0,0.0,0.0,0.0
