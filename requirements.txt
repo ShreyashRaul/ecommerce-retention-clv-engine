@@ -1,0 +1,10 @@
+pandas
+numpy
+sqlalchemy
+pymysql
+python-dotenv
+scikit-learn
+lightgbm
+joblib
+streamlit
+plotly
